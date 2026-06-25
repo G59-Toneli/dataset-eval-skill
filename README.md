@@ -46,14 +46,26 @@ structure, swap in your data.
 
 ## Install
 
-Copy the `golden-set-eval/` directory into a skills folder Claude Code reads:
+**Quickest — one command** (zero dependencies, nothing global installed):
 
 ```bash
 # user-level (available in every project)
-cp -r golden-set-eval ~/.claude/skills/
+npx github:G59-Toneli/dataset-eval-skill
 
-# or project-level
-cp -r golden-set-eval .claude/skills/
+# project-level (only this repo)
+npx github:G59-Toneli/dataset-eval-skill --project
+
+# or a custom skills folder
+npx github:G59-Toneli/dataset-eval-skill --dir path/to/skills
+```
+
+Then restart Claude Code (or run `/reload-plugins`).
+
+**Manual** — copy the `golden-set-eval/` directory into a skills folder Claude Code reads:
+
+```bash
+cp -r golden-set-eval ~/.claude/skills/     # user-level
+cp -r golden-set-eval .claude/skills/        # project-level
 ```
 
 It triggers on requests like *"how do I test this?"*, *"did this actually get

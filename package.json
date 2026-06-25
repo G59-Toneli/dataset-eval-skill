@@ -1,0 +1,38 @@
+{
+  "name": "dataset-eval-skill",
+  "version": "0.1.0",
+  "description": "A Claude skill for building golden sets to test AI systems — matching, RAG, LLM-as-judge — without false greens.",
+  "type": "module",
+  "bin": {
+    "dataset-eval-skill": "bin/install.mjs"
+  },
+  "files": [
+    "bin/",
+    "golden-set-eval/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=16.7.0"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "claude-skill",
+    "llm-eval",
+    "ai-evaluation",
+    "golden-dataset",
+    "rag",
+    "llm-as-judge"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/G59-Toneli/dataset-eval-skill.git"
+  },
+  "homepage": "https://github.com/G59-Toneli/dataset-eval-skill#readme",
+  "bugs": {
+    "url": "https://github.com/G59-Toneli/dataset-eval-skill/issues"
+  },
+  "author": "G59-Toneli",
+  "license": "MIT"
+}
